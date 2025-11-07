@@ -1,0 +1,83 @@
+.ticket-container {
+            width: 100%;
+            max-width: 400px;
+            margin: 20px auto;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            box-sizing: border-box;
+            background-color: #fff;
+        }
+ .header h1 {
+            font-size: 1.2em;
+            text-align: center;
+            color:#fff;
+            background-color: rgb(26, 26, 87);
+            font-family: cursive;
+            margin-bottom: 20px;
+        }
+.section-title {
+            background-color:  rgb(26, 26, 87); /* Azul Disney */
+            color: white;
+            padding: 5px 10px;
+            margin: 15px 0 10px;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+.details-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-size: 0.85em;
+        }
+.details-row span:first-child {
+            color: #555;
+        }
+.product-item {
+            display: flex;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+.product-image {
+            width: 80px;
+            margin-right: 15px;
+        }
+.product-image img {
+            width: 100%;
+            height: auto;
+        }
+.product-details {
+            flex-grow: 1;
+        }
+.product-details h4 {
+            margin: 0 0 5px;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+.product-details p {
+            margin: 2px 0;
+            font-size: 0.8em;
+            color: #555;
+        }
+.price-details {
+            text-align: right;
+            font-size: 0.9em;
+        }
+.price-details .total-price {
+            font-weight: bold;
+            color: red;
+            font-size: 1em;
+        }
+.summary-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 3px 0;
+            font-size: 0.9em;
+        }
+.summary-row.total {
+            font-weight: bold;
+            border-top: 1px dashed #ccc;
+            padding-top: 5px;
+            font-size: 1em;
+        }
